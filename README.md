@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/super_turtle_4556), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-12-21 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-21 |
 
 <!-- datadriven:index:end -->
