@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/super_turtle_4556), commit
 |---|---|---|---|
 | [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-12-21 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-12-21 |
-| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-12-21 |
+| [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-12-21 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-21 |
 
 <!-- datadriven:index:end -->
