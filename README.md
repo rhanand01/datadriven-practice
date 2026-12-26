@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/super_turtle_4556), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-26 |
 | [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-12-21 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-21 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-12-21 |
